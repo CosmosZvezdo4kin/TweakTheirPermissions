@@ -1,4 +1,4 @@
-<img src="https://i.imgur.com/50GrY3m.png" width="30%">
+<img src="https://github.com/CosmosZvezdo4kin/TweakTheirPermissions/blob/master/.github/img/tweak_their_permissions_logo.png?raw=true" width="30%">
 
 # TweakTheirPermissions
 Plugin for LabAPI that tweaks default LabAPI permissions provider (changes the way the player's group is defined)
