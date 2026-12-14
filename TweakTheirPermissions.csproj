@@ -37,13 +37,13 @@
     </PropertyGroup>
     <ItemGroup>
         <Reference Include="0Harmony">
-          <HintPath>E:\Dependencies\0Harmony.dll</HintPath>
-        </Reference>
-        <Reference Include="Assembly-CSharp">
-          <HintPath>E:\Dependencies\Assembly-CSharp.dll</HintPath>
+          <HintPath>$(EXILED_REFERENCES)\0Harmony.dll</HintPath>
         </Reference>
         <Reference Include="LabApi">
-          <HintPath>E:\Dependencies\LabApi-publicized.dll</HintPath>
+          <HintPath>$(EXILED_REFERENCES)\15.0\LabApi-Publicized.dll</HintPath>
+        </Reference>
+        <Reference Include="Northwood.SCPSL">
+          <HintPath>$(EXILED_REFERENCES)\15.0\Northwood.SCPSL.dll</HintPath>
         </Reference>
         <Reference Include="System"/>
         <Reference Include="System.Core"/>

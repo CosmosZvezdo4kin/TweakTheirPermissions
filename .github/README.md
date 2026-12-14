@@ -1,11 +1,16 @@
-![](https://i.imgur.com/50GrY3m.png)
+<img src="https://i.imgur.com/50GrY3m.png" width="30%">
 
 # TweakTheirPermissions
 Plugin for LabAPI that tweaks default LabAPI permissions provider (changes the way the player's group is defined)
+
 # Installation
 Put plugin dll from [releases](https://github.com/CosmosZvezdo4kin/TweakTheirPermissions/releases/latest) in `LabAPI/plugins/...`
 
-Put `0Harmony.dll` from [releases](https://github.com/CosmosZvezdo4kin/TweakTheirPermissions/releases/latest) in `LabAPI/dependencies/...`
+Put `0Harmony.dll` version `>= 2.2.0` from [Harmony releases](https://github.com/pardeike/Harmony/releases) or [my releases](https://github.com/CosmosZvezdo4kin/TweakTheirPermissions/releases/latest) (the archive will contain 2 folders; choose the version you need) in `LabAPI/dependencies/...`
+
+> [!WARNING]
+> If you encounter an error related to an incorrect version of `Harmony` when attempting to launch a server with multiple plugins, please use any version of `Harmony` that is `2.2.0` or higher - as required by the other plugins
+
 # FAQ
 > **Why does this plugin even exist ?**
 >

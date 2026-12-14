@@ -1,6 +1,7 @@
 ﻿using System;
 using System.Linq;
 using HarmonyLib;
+using LabApi.Features;
 using LabApi.Features.Console;
 using LabApi.Loader.Features.Plugins;
 
@@ -9,14 +10,11 @@ namespace TweakTheirPermissions;
 public class Core : Plugin
 {
     public override string Name => "TweakTheirPermissions";
-
     public override string Description => "Tweaks default LabAPI permissions provider (changes the way the player's group is defined)";
-    
     public override string Author => "CosmosZvezdochkin";
-
-    public override Version Version => new(1, 0, 1);
-
-    public override Version RequiredApiVersion => new(1, 1, 1);
+    public override Version Version => new(1, 0, 2);
+    public override Version RequiredApiVersion => new(LabApiProperties.CompiledVersion);
+    
     private Harmony _harmony;
     
     public override void Enable()
